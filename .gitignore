@@ -1,0 +1,16 @@
+# Archivos secretos
+.env
+*.env
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Entornos virtuales
+venv/
+.env/
+
+# Logs
+*.log
